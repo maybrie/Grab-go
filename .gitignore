@@ -52,3 +52,8 @@ android/*.keystore
 # Screen recording frames (dev only — not app assets)
 checkout_frames/
 video_frames/
+
+# Gradle build outputs inside the android module
+android/build/
+android/.gradle/
+
